@@ -1,3 +1,7 @@
+/*DERRICK MAINA
+CT101/G/26639/25
+COMPUTER SCIENCE 2.1
+
 #include <iostream>
 #include <string>
 using namespace std;
